@@ -1,0 +1,7 @@
+[gd_resource type="PlaneMesh" load_steps=1 format=3]
+
+[size = Vector2( 600, 600 )]
+[sub_resource type="StandardMaterial3D" id="1"]
+
+[resource]
+material = SubResource( "1" )
