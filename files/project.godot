@@ -1,13 +1,23 @@
+config_version=5
+
 [application]
-name="Concrete Echoes"
+
+config/name="Concrete Echoes"
 run/main_scene="res://main.tscn"
 config/features=PackedStringArray("4.5", "GL Compatibility")
-renderer/rendering_method="gl_compatibility"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
 
 [physics]
+
 3d/default_gravity=18.0
-3d/character_up=Vector3(0, 1, 0)
 
 [rendering]
-quality/drivers/compatibility/shader_gles3/force_derive_tessellation=false
-quality/drivers/compatibility/rendering/tonemap_mode=3
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
